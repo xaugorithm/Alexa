@@ -1,15 +1,85 @@
 <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Paper desk</title><style>
-:root{color-scheme:light dark;--bg:#f3f6f8;--ink:#14232d;--line:#b8c7d1;--go:#08775c}
-@media(prefers-color-scheme:dark){:root{--bg:#101c25;--ink:#e3edf3;--line:#34495a;--go:#52d6ae}}
-body{background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif;max-width:900px;margin:auto;padding:20px}
-h1{font-size:44px;margin:0}h2{border-top:3px solid var(--ink);padding-top:8px;margin-top:32px}
-svg{width:100%;height:auto;border-bottom:1px solid var(--line)}div{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
-td,th{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line);white-space:nowrap}</style>
-<h1>$10,000.00</h1><p>Paper equity, started at $10,000. </p>
-<p><b>2027-01-01 17:42 UTC: 24 ideas tested, 0 passed, 0 open, equity $10,000.00.</b></p>
-<svg viewBox="0 0 600 160" role="img" aria-label="Equity over runs"><polyline points="0.0,150.0 300.0,150.0 600.0,150.0" fill="none" stroke="var(--go)" stroke-width="3"/></svg>
-<h2>Open positions</h2><p>No open positions. The desk buys only when a passed idea signals.</p>
-<h2>Skeptic's ledger</h2><div><table><tr><th>Idea</th><th>Verdict</th><th>Unseen Sharpe</th><th>t</th><th>Deflated</th><th>Trades</th><th>Failed gates</th></tr><tr><td>ETH-USD trend 50</td><td>KILL</td><td>1.84</td><td>1.27</td><td>0.00</td><td>4</td><td>luck t-score, deflated Sharpe, 100 trades</td></tr><tr><td>BTC-USD trend 50</td><td>KILL</td><td>1.58</td><td>-0.47</td><td>0.00</td><td>7</td><td>luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>ETH-USD trend 20</td><td>KILL</td><td>1.38</td><td>-0.06</td><td>0.00</td><td>17</td><td>luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>SOL-USD trend 20</td><td>KILL</td><td>0.96</td><td>-0.24</td><td>0.00</td><td>14</td><td>luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>SOL-USD trend 50</td><td>KILL</td><td>0.57</td><td>-0.01</td><td>0.00</td><td>7</td><td>luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>BTC-USD trend 20</td><td>KILL</td><td>0.06</td><td>-1.73</td><td>0.00</td><td>14</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>SOL-USD momentum 50</td><td>KILL</td><td>-1.15</td><td>-4.57</td><td>0.00</td><td>73</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>SOL-USD breakout 50</td><td>KILL</td><td>-2.07</td><td>-5.08</td><td>0.00</td><td>70</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>ETH-USD momentum 50</td><td>KILL</td><td>-2.21</td><td>-2.76</td><td>0.00</td><td>66</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>BTC-USD momentum 50</td><td>KILL</td><td>-4.52</td><td>-6.81</td><td>0.00</td><td>63</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>ETH-USD reversion 50</td><td>KILL</td><td>-5.88</td><td>-9.11</td><td>0.00</td><td>76</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>SOL-USD momentum 20</td><td>KILL</td><td>-5.91</td><td>-6.55</td><td>0.00</td><td>123</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr><tr><td>ETH-USD breakout 50</td><td>KILL</td><td>-5.93</td><td>-4.12</td><td>0.00</td><td>72</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>SOL-USD reversion 50</td><td>KILL</td><td>-6.64</td><td>-8.34</td><td>0.00</td><td>82</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>BTC-USD momentum 20</td><td>KILL</td><td>-6.73</td><td>-11.92</td><td>0.00</td><td>126</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr><tr><td>SOL-USD breakout 20</td><td>KILL</td><td>-7.07</td><td>-10.64</td><td>0.00</td><td>138</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr><tr><td>ETH-USD momentum 20</td><td>KILL</td><td>-7.13</td><td>-5.77</td><td>0.00</td><td>125</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr><tr><td>ETH-USD breakout 20</td><td>KILL</td><td>-7.47</td><td>-6.46</td><td>0.00</td><td>120</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr><tr><td>BTC-USD reversion 50</td><td>KILL</td><td>-7.50</td><td>-10.40</td><td>0.00</td><td>77</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>BTC-USD breakout 50</td><td>KILL</td><td>-7.72</td><td>-8.95</td><td>0.00</td><td>70</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves</td></tr><tr><td>ETH-USD reversion 20</td><td>KILL</td><td>-8.52</td><td>-12.25</td><td>0.00</td><td>130</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr><tr><td>BTC-USD breakout 20</td><td>KILL</td><td>-8.93</td><td>-12.39</td><td>0.00</td><td>129</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr><tr><td>SOL-USD reversion 20</td><td>KILL</td><td>-10.01</td><td>-12.78</td><td>0.00</td><td>126</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr><tr><td>BTC-USD reversion 20</td><td>KILL</td><td>-11.56</td><td>-17.01</td><td>0.00</td><td>139</td><td>unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves</td></tr></table></div>
-<h2>Journal</h2><p>No fills yet.</p>
+:root{color-scheme:light dark;--bg:#f3f6f8;--card:#fff;--ink:#14232d;--mut:#5b6f7d;--go:#08775c;--no:#b4233c}
+@media(prefers-color-scheme:dark){:root{--bg:#101c25;--card:#1a2a36;--ink:#e3edf3;--mut:#91a7b6;--go:#52d6ae;--no:#ff7b8e}}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif;max-width:640px;margin:auto;padding:16px}
+h1{font-size:42px;margin:0;font-variant-numeric:tabular-nums}h2{font-size:19px;margin:28px 0 8px}
+.m{color:var(--mut)}.up{color:var(--go)}.dn{color:var(--no)}
+.row{display:flex;gap:8px}.row button{flex:1}
+button{font:inherit;color:inherit;background:var(--card);border:2px solid transparent;border-radius:10px;padding:8px}
+button[aria-pressed=true]{border-color:var(--go)}
+svg{width:100%;height:150px;background:var(--card);border-radius:10px;margin-top:8px}
+details,.box{background:var(--card);border-radius:10px;padding:10px 12px;margin:6px 0}
+summary{display:flex;justify-content:space-between;cursor:pointer}</style>
+<h1 id="eq"></h1><div id="pl"></div><p class="m" id="status"></p>
+<div class="row" id="tabs"></div><svg id="chart" viewBox="0 0 300 100" preserveAspectRatio="none" role="img" aria-label="Recent price"></svg><div class="m" id="range"></div>
+<h2>Open positions</h2><div id="pos"></div>
+<h2>Skeptic's ledger</h2><div class="row" id="filter"></div><div id="ledger"></div>
+<h2>Journal</h2><div id="journal"></div>
+<p class="m" id="brief"></p>
+<script>
+const D={"demo": false, "start": 10000, "brief": "2027-01-01 17:57 UTC: 24 ideas tested, 0 passed, 0 open, equity $10,000.00.", "markets": ["BTC-USD", "ETH-USD", "SOL-USD"], "cash": 10000, "curve": [["2027-01-01 17:32 UTC", 10000], ["2027-01-01 17:33 UTC", 10000], ["2027-01-01 17:42 UTC", 10000], ["2027-01-01 17:57 UTC", 10000]], "positions": {}, "ledger": {"BTC-USD trend 20": {"sr": -0.028606503775575474, "unseen": 0.061881173041782624, "t": -1.72852709452494, "dsr": 0.0, "ret": -0.34010612985686517, "trades": 14, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "BTC-USD", "kind": "trend", "n": 20}, "BTC-USD trend 50": {"sr": -0.008693574332780887, "unseen": 1.5798301415851002, "t": -0.46929748539953586, "dsr": 1.1657341758564144e-15, "ret": -0.14068793905055177, "trades": 7, "verdict": "KILL", "why": "luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "BTC-USD", "kind": "trend", "n": 50}, "BTC-USD momentum 20": {"sr": -0.20252232192688777, "unseen": -6.7264760385973075, "t": -11.924682308047378, "dsr": 0.0, "ret": -0.9813360559837824, "trades": 126, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "BTC-USD", "kind": "momentum", "n": 20}, "BTC-USD momentum 50": {"sr": -0.12011792605916964, "unseen": -4.52085638050041, "t": -6.807014674210404, "dsr": 0.0, "ret": -0.8625110037952126, "trades": 63, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "BTC-USD", "kind": "momentum", "n": 50}, "BTC-USD breakout 20": {"sr": -0.24905926772533557, "unseen": -8.927060997153271, "t": -12.392127835229996, "dsr": 0.0, "ret": -0.9827533974719688, "trades": 129, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "BTC-USD", "kind": "breakout", "n": 20}, "BTC-USD breakout 50": {"sr": -0.167545143821295, "unseen": -7.720163643159883, "t": -8.947218554372196, "dsr": 0.0, "ret": -0.8628713520509431, "trades": 70, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "BTC-USD", "kind": "breakout", "n": 50}, "BTC-USD reversion 20": {"sr": -0.25045826084867295, "unseen": -11.561323931772415, "t": -17.009731950973347, "dsr": 0.0, "ret": -0.9800000993081737, "trades": 139, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "BTC-USD", "kind": "reversion", "n": 20}, "BTC-USD reversion 50": {"sr": -0.15734195985262178, "unseen": -7.497705941926988, "t": -10.402889672707905, "dsr": 0.0, "ret": -0.8770912958497593, "trades": 77, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "BTC-USD", "kind": "reversion", "n": 50}, "ETH-USD trend 20": {"sr": 0.00041639720613788903, "unseen": 1.3794903468085862, "t": -0.05863870727633119, "dsr": 2.5146551507759796e-14, "ret": -0.08450739894270087, "trades": 17, "verdict": "KILL", "why": "luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "ETH-USD", "kind": "trend", "n": 20}, "ETH-USD trend 50": {"sr": 0.027393400586502477, "unseen": 1.8391410540795157, "t": 1.2744176153044235, "dsr": 5.3226756335789105e-11, "ret": 0.535268215926713, "trades": 4, "verdict": "KILL", "why": "luck t-score, deflated Sharpe, 100 trades", "market": "ETH-USD", "kind": "trend", "n": 50}, "ETH-USD momentum 20": {"sr": -0.14728407668188656, "unseen": -7.130675676899719, "t": -5.770087329648359, "dsr": 0.0, "ret": -0.9758375946974159, "trades": 125, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "ETH-USD", "kind": "momentum", "n": 20}, "ETH-USD momentum 50": {"sr": -0.06672844096206886, "unseen": -2.210650009930743, "t": -2.761440528206781, "dsr": 0.0, "ret": -0.824636089929258, "trades": 66, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "ETH-USD", "kind": "momentum", "n": 50}, "ETH-USD breakout 20": {"sr": -0.15776584721150333, "unseen": -7.467443073523376, "t": -6.462881576916211, "dsr": 0.0, "ret": -0.9574313953248337, "trades": 120, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "ETH-USD", "kind": "breakout", "n": 20}, "ETH-USD breakout 50": {"sr": -0.10872755673611882, "unseen": -5.9286632100344345, "t": -4.1198157607629415, "dsr": 0.0, "ret": -0.8267261531008611, "trades": 72, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "ETH-USD", "kind": "breakout", "n": 50}, "ETH-USD reversion 20": {"sr": -0.20614342174715544, "unseen": -8.515584346093254, "t": -12.25157179138014, "dsr": 0.0, "ret": -0.9788595425233438, "trades": 130, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "ETH-USD", "kind": "reversion", "n": 20}, "ETH-USD reversion 50": {"sr": -0.15158935693747994, "unseen": -5.8773374520414245, "t": -9.106068323485983, "dsr": 0.0, "ret": -0.9003484085107846, "trades": 76, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "ETH-USD", "kind": "reversion", "n": 50}, "SOL-USD trend 20": {"sr": -0.0024621718677824644, "unseen": 0.9625459995653595, "t": -0.23690766428698395, "dsr": 9.381384558082573e-15, "ret": -0.1538705230465297, "trades": 14, "verdict": "KILL", "why": "luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "SOL-USD", "kind": "trend", "n": 20}, "SOL-USD trend 50": {"sr": 0.0027059587323034805, "unseen": 0.5667307845122234, "t": -0.011242201177525895, "dsr": 5.667688540711424e-14, "ret": -0.055046391797220484, "trades": 7, "verdict": "KILL", "why": "luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "SOL-USD", "kind": "trend", "n": 50}, "SOL-USD momentum 20": {"sr": -0.13444429542385197, "unseen": -5.908550419156041, "t": -6.549258238718384, "dsr": 0.0, "ret": -0.9769583233429782, "trades": 123, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "SOL-USD", "kind": "momentum", "n": 20}, "SOL-USD momentum 50": {"sr": -0.09151832214803872, "unseen": -1.1531270440157393, "t": -4.56899584732716, "dsr": 0.0, "ret": -0.9036790182007228, "trades": 73, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "SOL-USD", "kind": "momentum", "n": 50}, "SOL-USD breakout 20": {"sr": -0.20466010650763186, "unseen": -7.07190872426161, "t": -10.638481270025034, "dsr": 0.0, "ret": -0.9823908740900896, "trades": 138, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "SOL-USD", "kind": "breakout", "n": 20}, "SOL-USD breakout 50": {"sr": -0.10966309188290456, "unseen": -2.0691070341628257, "t": -5.075147121329909, "dsr": 0.0, "ret": -0.8069146190392313, "trades": 70, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "SOL-USD", "kind": "breakout", "n": 50}, "SOL-USD reversion 20": {"sr": -0.1999858036222673, "unseen": -10.009368958524567, "t": -12.776649120126718, "dsr": 0.0, "ret": -0.9842226444415266, "trades": 126, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, both halves", "market": "SOL-USD", "kind": "reversion", "n": 20}, "SOL-USD reversion 50": {"sr": -0.14362112145433295, "unseen": -6.635154445002801, "t": -8.340333996330354, "dsr": 0.0, "ret": -0.9321933826614595, "trades": 82, "verdict": "KILL", "why": "unseen Sharpe, luck t-score, deflated Sharpe, costs, 100 trades, both halves", "market": "SOL-USD", "kind": "reversion", "n": 50}}, "fills": []}, $=id=>document.getElementById(id), price={}, hist={};
+let market=D.markets[0], show="All";
+const usd=x=>"$"+x.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+const api=p=>fetch("https://api.exchange.coinbase.com/products/"+p).then(r=>{if(!r.ok)throw 0;return r.json()});
+
+function head(){
+  let eq=D.cash, live=true;
+  for(const[m,p] of Object.entries(D.positions)){eq+=p.qty*(price[m]||p.entry); if(!price[m])live=false}
+  const diff=eq-D.start;
+  $("eq").textContent=usd(eq);
+  $("pl").className=diff<0?"dn":"up";
+  $("pl").textContent=(diff<0?"-":"+")+usd(Math.abs(diff))+" since start"+(live?"":" (waiting for prices)");
+  $("pos").innerHTML=Object.entries(D.positions).map(([m,p])=>{
+    const c=price[m]||p.entry, g=(c-p.entry)*p.qty;
+    return `<div class="box"><b>${m}</b> <span class="${g<0?"dn":"up"}">${g<0?"-":"+"}${usd(Math.abs(g))}</span><br>
+    <span class="m">entry ${usd(p.entry)}, now ${usd(c)}, stop ${usd(p.stop)}</span></div>`}).join("")
+    ||'<p class="m">None. The desk buys only when a passed idea signals.</p>';
+}
+function tabs(){
+  $("tabs").innerHTML=D.markets.map(m=>`<button aria-pressed="${m==market}" data-m="${m}">${m.split("-")[0]}<br><b>${price[m]?usd(price[m]):"..."}</b></button>`).join("");
+}
+function chart(){
+  const v=hist[market];
+  if(!v){$("chart").innerHTML="";$("range").textContent=D.demo?"Live prices are off in demo mode.":"Loading chart...";return}
+  const lo=Math.min(...v),hi=Math.max(...v),ch=(v.at(-1)/v[0]-1)*100;
+  const pts=v.map((x,i)=>`${i*300/(v.length-1)},${95-(x-lo)/(hi-lo||1)*90}`).join(" ");
+  $("chart").innerHTML=`<polyline points="${pts}" fill="none" stroke="var(--${ch<0?"no":"go"})" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
+  $("range").textContent=`Last 24 hours: ${ch.toFixed(2)}%. Low ${usd(lo)}, high ${usd(hi)}.`;
+}
+function ledger(){
+  $("filter").innerHTML=["All",...D.markets].map(m=>`<button aria-pressed="${m==show}" data-f="${m}">${m.split("-")[0]}</button>`).join("");
+  $("ledger").innerHTML=Object.entries(D.ledger).filter(([k,x])=>show=="All"||x.market==show)
+   .sort((a,b)=>b[1].unseen-a[1].unseen).map(([k,x])=>{
+    const gates=[["Unseen Sharpe (0.5+)",x.unseen.toFixed(2),"unseen Sharpe"],["Luck t-score (over 3)",x.t.toFixed(2),"luck t-score"],
+      ["Deflated Sharpe (0.95+)",x.dsr.toFixed(2),"deflated Sharpe"],["Return after costs",(x.ret*100).toFixed(1)+"%","costs"],
+      ["Trades (100+)",x.trades,"100 trades"],["Both halves profit","","both halves"]];
+    const failed=x.why?x.why.split(", "):[];
+    return `<details><summary><span>${k}</span><b class="${x.verdict=="PASS"?"up":"dn"}">${x.verdict} ${6-failed.length}/6</b></summary>`+
+      gates.map(([n,v,id])=>`<div class="${failed.includes(id)?"dn":"up"}">${failed.includes(id)?"✗":"✓"} ${n} ${v}</div>`).join("")+"</details>"}).join("");
+}
+function tick(){
+  const now=new Date(), next=new Date(now); next.setUTCSeconds(0,0);
+  do next.setUTCMinutes(next.getUTCMinutes()+1); while(next.getUTCMinutes()%15!=7);
+  const s=Math.floor((next-now)/1000);
+  $("status").textContent=`Next scheduled run in ${Math.floor(s/3600)}h ${Math.floor(s/60)%60}m ${s%60}s`;
+}
+async function prices(){
+  if(D.demo)return;
+  await Promise.all([...new Set([...D.markets,...Object.keys(D.positions)])].map(async m=>{
+    try{price[m]=+(await api(m+"/ticker")).price}catch(e){}}));
+  head();tabs();
+}
+async function history(){
+  const m=market; if(D.demo)return;
+  try{const r=await api(m+"/candles?granularity=900"); hist[m]=r.slice(0,96).reverse().map(c=>c[4]); chart()}
+  catch(e){if(m==market)$("range").textContent="Chart unavailable. Tap the market to retry."}
+}
+document.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b)return;
+  if(b.dataset.m){market=b.dataset.m;tabs();chart();history()} else {show=b.dataset.f;ledger()}});
+$("journal").innerHTML=[...D.fills].reverse().map(f=>`<div class="box"><b>${f.side} ${f.market}</b> at ${usd(f.price)}<br><span class="m">${f.time}, ${f.why}</span></div>`).join("")||'<p class="m">No trades yet.</p>';
+$("brief").textContent="Last bot run: "+D.brief+(D.demo?" DEMO, made-up prices.":"");
+head();tabs();chart();ledger();tick();prices();history();
+setInterval(tick,1000);setInterval(prices,10000);setInterval(history,300000);
+setTimeout(()=>location.reload(),900000);
+</script>
